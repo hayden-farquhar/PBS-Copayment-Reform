@@ -1,5 +1,7 @@
 # PBS Copayment Reform: Replication Code
 
+> **Correction notice (18 December 2026).** The dose-response and triple-difference analyses in `scripts/08_event_study_did.R` (sections 8 and 9) use a price-exposure variable that measures two decades of drug-price change rather than the reform (values from -$531 to +$13,393 per script, against a maximum reform-induced change of $12.50). Results that depend on them, including the "no detectable change in dispensing" conclusion below and in the SSRN preprint (doi:10.2139/ssrn.6397558), should not be relied upon. The project is closed and the paper was not published in a journal. See [CORRECTION_NOTICE.md](CORRECTION_NOTICE.md).
+
 Analytical code for: **"Australia's 2023 PBS copayment reduction did not increase prescription dispensing: a natural-experiment evaluation and a cautionary tale for policies timed to 1 January"**
 
 **Author:** Hayden Farquhar, MBBS MPHTM
